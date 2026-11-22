@@ -1,0 +1,17 @@
+{
+  "name": "@qasimha/angular",
+  "version": "0.1.0",
+  "description": "Qasimha checkout for Angular: hosted checkout (redirect or popup), return handling, instalment promo and payment-option components.",
+  "license": "MIT",
+  "author": "Qasimha",
+  "keywords": ["qasimha", "bnpl", "checkout", "angular", "instalments"],
+  "peerDependencies": {
+    "@angular/common": ">=19.0.0",
+    "@angular/core": ">=19.0.0",
+    "@angular/router": ">=19.0.0"
+  },
+  "dependencies": {
+    "tslib": "^2.3.0"
+  },
+  "sideEffects": false
+}
