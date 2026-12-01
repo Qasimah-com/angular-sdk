@@ -1,7 +1,7 @@
 import { HttpClient } from '@angular/common/http';
 import { Injectable, computed, effect, inject, signal } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
-import type { CheckoutSession } from '@qasimha/angular';
+import type { CheckoutSession } from '@qasimha/angular-sdk';
 import { firstValueFrom, map } from 'rxjs';
 
 export interface Product {

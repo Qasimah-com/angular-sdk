@@ -1,7 +1,7 @@
 import { ChangeDetectionStrategy, Component, inject, input, resource } from '@angular/core';
 import { JsonPipe } from '@angular/common';
 import { RouterLink } from '@angular/router';
-import { QasimhaAmountComponent, type QasimhaReturn } from '@qasimha/angular';
+import { QasimhaAmountComponent, type QasimhaReturn } from '@qasimha/angular-sdk';
 import { LanguageService } from '../services/language';
 import { StoreService } from '../services/store';
 

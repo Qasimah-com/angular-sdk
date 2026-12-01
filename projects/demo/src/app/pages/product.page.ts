@@ -1,6 +1,6 @@
 import { CUSTOM_ELEMENTS_SCHEMA, ChangeDetectionStrategy, Component, computed, inject, input } from '@angular/core';
 import { Router, RouterLink } from '@angular/router';
-import { QasimhaAmountComponent } from '@qasimha/angular';
+import { QasimhaAmountComponent } from '@qasimha/angular-sdk';
 import { LanguageService } from '../services/language';
 import { StoreService } from '../services/store';
 import { ProductArt } from './product-art';

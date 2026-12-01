@@ -1,5 +1,5 @@
 import { DOCUMENT, Injectable, computed, effect, inject } from '@angular/core';
-import { QasimhaConfigStore, type Language } from '@qasimha/angular';
+import { QasimhaConfigStore, type Language } from '@qasimha/angular-sdk';
 
 const KEY = 'demo-store-language';
 

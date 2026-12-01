@@ -1,5 +1,5 @@
 {
-  "name": "@qasimha/angular",
+  "name": "@qasimha/angular-sdk",
   "version": "0.1.0",
   "description": "Qasimha checkout for Angular: hosted checkout (redirect or popup), return handling, instalment promo and payment-option components.",
   "license": "MIT",

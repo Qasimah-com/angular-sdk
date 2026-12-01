@@ -1,7 +1,7 @@
 import { HttpClient, provideHttpClient, withFetch } from '@angular/common/http';
 import { ApplicationConfig, inject, provideBrowserGlobalErrorListeners } from '@angular/core';
 import { provideRouter, withComponentInputBinding } from '@angular/router';
-import { provideQasimha, type QasimhaConfig } from '@qasimha/angular';
+import { provideQasimha, type QasimhaConfig } from '@qasimha/angular-sdk';
 import { firstValueFrom } from 'rxjs';
 import { routes } from './app.routes';
 import { savedLanguage } from './services/language';

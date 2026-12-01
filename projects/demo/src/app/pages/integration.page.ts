@@ -12,13 +12,13 @@ const STEPS: Step[] = [
     title: 'Install the package',
     body: 'One browser package. It never holds a secret key.',
     file: 'terminal',
-    code: `npm install @qasimha/angular`,
+    code: `npm install @qasimha/angular-sdk`,
   },
   {
     title: 'Configure the SDK from your backend',
     body: 'Your backend returns the publishable key (pk_…), the language and the return URLs. The config loads before the app starts.',
     file: 'app.config.ts',
-    code: `import { provideQasimha, QasimhaConfig } from '@qasimha/angular';
+    code: `import { provideQasimha, QasimhaConfig } from '@qasimha/angular-sdk';
 
 export const appConfig: ApplicationConfig = {
   providers: [

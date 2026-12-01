@@ -12,7 +12,7 @@
     "isolatedModules": true,
     "experimentalDecorators": true,
     "paths": {
-      "@qasimha/angular": ["./projects/qasimha-angular/src/public-api.ts"]
+      "@qasimha/angular-sdk": ["./projects/qasimha-angular/src/public-api.ts"]
     },
     "importHelpers": true,
     "target": "ES2022",

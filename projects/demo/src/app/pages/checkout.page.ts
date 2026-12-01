@@ -8,7 +8,7 @@ import {
   QasimhaPaymentOptionComponent,
   type CheckoutResult,
   type Presentation,
-} from '@qasimha/angular';
+} from '@qasimha/angular-sdk';
 import { LanguageService } from '../services/language';
 import { SHIPPING, StoreService, type Customer } from '../services/store';
 

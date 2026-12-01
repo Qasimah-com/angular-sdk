@@ -1,10 +1,10 @@
-# @qasimha/angular
+# @qasimha/angular-sdk
 
 New to Qasimha? Start with [Getting started](../../../../docs/getting-started.md) for the overall
 integration flow; this page covers the Angular package only.
 
 Qasimha checkout for Angular apps. Your server creates the checkout session with a server SDK
-(`@qasimha/sdk`, `qasimha/php-sdk`, `Qasimha.Sdk`, `com.qasimha:qasimha-sdk`); this package
+(`@qasimha/sdk`, `qasimha/sdk`, `Qasimha.Sdk`, `com.qasimha:sdk`); this package
 presents the hosted checkout, reads the outcome when the shopper comes back, and shows instalment
 plans on product, cart and checkout pages.
 
@@ -89,13 +89,13 @@ cp <path-to-repository>/web/angular/dist/qasimha-angular/qasimha-angular-0.1.0.t
 npm install ./vendor/qasimha-angular-0.1.0.tgz
 ```
 
-Your `package.json` then lists `"@qasimha/angular": "file:vendor/qasimha-angular-0.1.0.tgz"`.
+Your `package.json` then lists `"@qasimha/angular-sdk": "file:vendor/qasimha-angular-0.1.0.tgz"`.
 Commit `vendor/` so your CI installs the same file. Imports are the same as for the npm package.
 
 Once the package is published:
 
 ```bash
-npm install @qasimha/angular
+npm install @qasimha/angular-sdk
 ```
 
 Peer dependencies: `@angular/core`, `@angular/common` and `@angular/router` 19 or later.
@@ -110,7 +110,7 @@ own backend (see [Configuration](#configuration)):
 import { ApplicationConfig, inject } from '@angular/core';
 import { HttpClient, provideHttpClient } from '@angular/common/http';
 import { provideRouter, withComponentInputBinding } from '@angular/router';
-import { provideQasimha, QasimhaConfig } from '@qasimha/angular';
+import { provideQasimha, QasimhaConfig } from '@qasimha/angular-sdk';
 import { firstValueFrom } from 'rxjs';
 import { routes } from './app.routes';
 
@@ -131,7 +131,7 @@ the first component renders. `provideQasimha` also accepts a configuration objec
 The components are standalone; import the ones you use:
 
 ```ts
-import { QasimhaPromoComponent, QasimhaPaymentOptionComponent, QasimhaPayButtonComponent, QasimhaAmountComponent } from '@qasimha/angular';
+import { QasimhaPromoComponent, QasimhaPaymentOptionComponent, QasimhaPayButtonComponent, QasimhaAmountComponent } from '@qasimha/angular-sdk';
 
 @Component({ imports: [QasimhaPromoComponent, QasimhaPayButtonComponent], … })
 ```
@@ -207,7 +207,7 @@ files. You then build once per environment.
 
 ```ts
 // src/environments/environment.ts (sandbox)
-import type { QasimhaConfig } from '@qasimha/angular';
+import type { QasimhaConfig } from '@qasimha/angular-sdk';
 
 export const environment = {
   qasimha: {
@@ -349,7 +349,7 @@ closes the popup. While the popup is open, `<qasimha-pay-button>` shows an overl
 
 ```ts
 // app.routes.ts
-import { qasimhaReturnResolver } from '@qasimha/angular';
+import { qasimhaReturnResolver } from '@qasimha/angular-sdk';
 
 { path: 'checkout/return', component: ReturnPage, resolve: { qasimha: qasimhaReturnResolver } }
 ```
